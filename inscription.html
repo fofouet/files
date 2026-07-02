@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inscription — Vex Voyage</title>
+  <meta name="description" content="Créez votre compte Vex Voyage pour réserver vos billets de bus, louer un véhicule ou expédier un colis au Cameroun.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="/node_modules/bootstrap/dist/css/bootstrap.min.css">
+</head>
+<body>
+
+ <header>
+  <nav class="navbar navbar-expand-lg navbar-vex">
+    <div class="container">
+      <a class="navbar-brand navbar-brand-vex" href="index.html">
+        <span class="brand-icon"><i class="bi bi-signpost-split-fill"></i></span>
+        Vex<span class="brand-accent">Voyage</span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Accueil</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="a-propos.html">À propos</a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="d-flex ms-lg-3">
+        <a href="connexion.html" class="btn btn-outline-primary">J'ai déjà un compte</a>
+      </div>
+    </div>
+  </nav>
+</header>
+
+ <!-- ============================== INSCRIPTION OPTIMISÉE ============================== -->
+<main class="bg-light">
+  <div class="container-fluid p-0">
+    <div class="row g-0 align-items-center" style="min-height: 100vh;">
+      
+      <!-- Colonne visuelle (Masquée sur mobile) -->
+      <div class="col-lg-5 d-none d-lg-block h-100 position-relative">
+        <div class="h-100 w-100" style="background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('https://images.unsplash.com/photo-1556388158-158ea5ccacbc?auto=format&fit=crop&w=1000&q=80') center/cover;">
+          <div class="position-absolute bottom-0 start-0 p-5 text-white">
+            <h2 class="display-5 fw-bold">Voyagez l'esprit léger</h2>
+            <p class="lead opacity-75">Créez votre compte et accédez à tous nos services en un seul lieu.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Colonne formulaire -->
+      <div class="col-lg-7 d-flex align-items-center justify-content-center p-4 p-md-5">
+        <div class="bg-white p-4 p-md-5 rounded-4 shadow-sm" style="max-width: 600px; width: 100%;">
+          <h2 class="fw-bold mb-2">Créer un compte</h2>
+          <p class="text-muted mb-4">Rejoignez la communauté Vex Voyage.</p>
+
+          <form class="needs-validation" novalidate>
+            <div class="row g-3">
+              <!-- Noms -->
+              <div class="col-md-6">
+                <label class="form-label fw-semibold">Prénom</label>
+                <input type="text" class="form-control form-control-lg bg-light border-0" placeholder="Aïcha" required>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label fw-semibold">Nom</label>
+                <input type="text" class="form-control form-control-lg bg-light border-0" placeholder="Mballa" required>
+              </div>
+
+              <!-- Contact -->
+              <div class="col-md-6">
+                <label class="form-label fw-semibold">Téléphone (+237)</label>
+                <input type="tel" class="form-control form-control-lg bg-light border-0" placeholder="6 99 00 00 00" required>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label fw-semibold">Adresse e-mail</label>
+                <input type="email" class="form-control form-control-lg bg-light border-0" placeholder="vous@exemple.com" required>
+              </div>
+
+              <!-- Ville -->
+              <div class="col-12">
+                <label class="form-label fw-semibold">Ville de résidence</label>
+                <select class="form-select form-select-lg bg-light border-0" required>
+                  <option value="" selected disabled>Sélectionnez votre ville</option>
+                  <option>Douala</option><option>Yaoundé</option><option>Bafoussam</option>
+                  <option>Bamenda</option><option>Limbe</option><option>Kribi</option>
+                </select>
+              </div>
+
+              <!-- Mots de passe -->
+              <div class="col-md-6">
+                <label class="form-label fw-semibold">Mot de passe</label>
+                <input type="password" class="form-control form-control-lg bg-light border-0" placeholder="••••••••" required>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label fw-semibold">Confirmer</label>
+                <input type="password" class="form-control form-control-lg bg-light border-0" placeholder="••••••••" required>
+              </div>
+
+              <!-- Conditions -->
+              <div class="col-12">
+                <div class="form-check">
+                  <input class="form-check-input" type="checkbox" id="terms" required>
+                  <label class="form-check-label small text-muted" for="terms">
+                    J'accepte les conditions générales et la politique de confidentialité.
+                  </label>
+                </div>
+              </div>
+
+              <div class="col-12 mt-4">
+                <button type="submit" class="btn btn-primary btn-lg w-100 rounded-pill fw-bold shadow">Créer mon compte</button>
+              </div>
+            </div>
+          </form>
+
+          <!-- Socials -->
+          <div class="text-center my-4 small text-muted">Ou continuer avec</div>
+          <div class="row g-2">
+            <div class="col-6"><button class="btn btn-light w-100 rounded-pill border"><i class="bi bi-google me-2"></i>Google</button></div>
+            <div class="col-6"><button class="btn btn-light w-100 rounded-pill border"><i class="bi bi-facebook me-2"></i>Facebook</button></div>
+          </div>
+
+          <p class="text-center text-muted small mt-4 mb-0">
+            Déjà inscrit ? <a href="connexion.html" class="fw-bold text-decoration-none">Connectez-vous ici</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+  <link rel="stylesheet" href="/node_modules/bootstrap/dist/js/bootstrap.min.js">;
+</body>
+</html>

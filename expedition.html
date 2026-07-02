@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>expedition</title>
+<link rel="stylesheet" href="/node_modules/bootstrap/dist/css/bootstrap.min.css">
+</head>
+<body>
+    <header>
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top py-3">
+    <div class="container">
+      <!-- Logo -->
+      <a class="navbar-brand d-flex align-items-center fw-bold" href="index.html">
+        <span class="brand-icon text-primary me-2"><i class="bi bi-signpost-split-fill"></i></span>
+        Vex<span class="text-primary">Voyage</span>
+      </a>
+
+      <!-- Hamburger Menu -->
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Basculer la navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Navigation Links -->
+      <div class="collapse navbar-collapse" id="mainNavbar">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link px-lg-3" href="index.html">Accueil</a></li>
+          <li class="nav-item"><a class="nav-link px-lg-3 active fw-semibold" href="a-propos.html">À propos</a></li>
+          <li class="nav-item"><a class="nav-link px-lg-3" href="reservation.html">Réservation</a></li>
+          <li class="nav-item"><a class="nav-link px-lg-3" href="expedition.html">Expédition</a></li>
+        </ul>
+
+        <!-- Auth Buttons -->
+        <div class="d-flex gap-2 mt-3 mt-lg-0">
+          <a href="inscription.html" class="btn btn-outline-primary rounded-pill px-4">Inscription</a>
+          <a href="connexion.html" class="btn btn-primary rounded-pill px-4">Connexion</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+</header>
+
+
+
+  <!-- ============================== PRÉSENTATION ============================== -->
+  <section class="py-5">
+  <div class="container py-4">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6 order-lg-2">
+        <div class="position-relative">
+          <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=800&q=80" alt="Bus Vex Voyage" class="img-fluid rounded-4 shadow-lg">
+        </div>
+      </div>
+      <div class="col-lg-6 order-lg-1">
+        <span class="badge bg-primary bg-opacity-10 text-primary mb-3 px-3 py-2 rounded-pill">Notre histoire</span>
+        <h2 class="display-6 fw-bold mb-4">Une agence pensée pour le voyageur camerounais</h2>
+        <p class="text-muted mb-4">Vex Voyage est née à Douala avec une conviction simple : se déplacer au Cameroun doit être fiable, abordable et confortable, que ce soit pour un trajet professionnel, une visite familiale ou l'envoi d'un colis urgent.</p>
+        
+        <div class="row g-4 mt-2">
+          <div class="col-4"><h3 class="fw-bold text-primary">10+</h3><small class="text-muted">Années d'activité</small></div>
+          <div class="col-4"><h3 class="fw-bold text-primary">18</h3><small class="text-muted">Villes desservies</small></div>
+          <div class="col-4"><h3 class="fw-bold text-primary">60+</h3><small class="text-muted">Bus modernes</small></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="py-5">
+
+    
+  <div class="container">
+    <div class="bg-white p-4 p-md-5 rounded-4 shadow-sm border" style="max-width: 800px; margin: auto;">
+      <h2 class="fw-bold mb-4">Fiche d'expédition de colis</h2>
+      <p class="text-muted mb-4">Veuillez remplir les informations ci-dessous pour traiter votre envoi.</p>
+
+      <form class="row g-3">
+        <!-- Expéditeur -->
+        <div class="col-md-6">
+          <label class="form-label fw-semibold">Nom de l'expéditeur</label>
+          <input type="text" class="form-control form-control-lg bg-light border-0" placeholder="Nom complet">
+        </div>
+
+        <!-- Email -->
+        <div class="col-md-6">
+          <label class="form-label fw-semibold">Adresse e-mail</label>
+          <input type="email" class="form-control form-control-lg bg-light border-0" placeholder="votre@email.com">
+        </div>
+
+        <!-- Destination -->
+        <div class="col-12">
+          <label class="form-label fw-semibold">Destination du colis</label>
+          <input type="text" class="form-control form-control-lg bg-light border-0" placeholder="Ville, quartier, adresse précise">
+        </div>
+
+        <!-- Description -->
+        <div class="col-12">
+          <label class="form-label fw-semibold">Description du colis</label>
+          <textarea class="form-control form-control-lg bg-light border-0" rows="3" placeholder="Décrivez le contenu de votre colis..."></textarea>
+        </div>
+
+        <!-- Poids et Précisions -->
+        <div class="col-md-6">
+          <label class="form-label fw-semibold">Poids du colis</label>
+          <select class="form-select form-select-lg bg-light border-0">
+            <option selected>Poids plume</option>
+            <option>Poids moyen</option>
+            <option>Poids lourd</option>
+          </select>
+        </div>
+
+        <div class="col-md-6">
+          <label class="form-label fw-semibold">Précisions particulières</label>
+          <input type="text" class="form-control form-control-lg bg-light border-0" placeholder="Ex: Fragile, urgent...">
+        </div>
+
+        <!-- Conditions -->
+        <div class="col-12">
+          <div class="form-check py-2">
+            <input class="form-check-input" type="checkbox" id="terms">
+            <label class="form-check-label text-muted" for="terms">
+              J'accepte les conditions générales d'expédition.
+            </label>
+          </div>
+        </div>
+
+        <!-- Bouton -->
+        <div class="col-12 pt-3">
+          <button type="submit" class="btn btn-primary btn-lg w-100 rounded-pill shadow-sm">Valider l'expédition</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+    <footer class="footer-vex py-5 bg-dark text-white">
+  <div class="container">
+    <div class="row g-4">
+      
+      <!-- Brand & Description -->
+      <div class="col-lg-4">
+        <a class="navbar-brand-vex text-white d-inline-flex mb-3" href="index.html">
+          <span class="brand-icon me-2"><i class="bi bi-signpost-split-fill"></i></span>
+          Vex<span class="brand-accent">Voyage</span>
+        </a>
+        <p class="text-white-50 small">Agence de voyage terrestre basée à Douala, Cameroun. Réservation de bus, location de véhicules et expédition de colis partout au pays.</p>
+        <div class="d-flex gap-3 mt-3">
+          <a href="#" class="social-icon-circle" aria-label="Suivez-nous sur Facebook"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="social-icon-circle" aria-label="Découvrez nos photos sur Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="social-icon-circle" aria-label="Contactez-nous sur WhatsApp"><i class="bi bi-whatsapp"></i></a>
+        </div>
+      </div>
+
+      <!-- Navigation -->
+      <nav class="col-lg-2 col-md-4" aria-label="Navigation principale">
+        <h6 class="text-uppercase mb-3">Navigation</h6>
+        <ul class="list-unstyled d-flex flex-column gap-2">
+          <li><a href="index.html" class="text-white-50 text-decoration-none">Accueil</a></li>
+          <li><a href="a-propos.html" class="text-white-50 text-decoration-none">À propos</a></li>
+          <li><a href="reservation.html" class="text-white-50 text-decoration-none">Réservation</a></li>
+          <li><a href="#" class="text-white-50 text-decoration-none">Location</a></li>
+        </ul>
+      </nav>
+
+      <!-- Services -->
+      <nav class="col-lg-2 col-md-4" aria-label="Navigation des services">
+        <h6 class="text-uppercase mb-3">Services</h6>
+        <ul class="list-unstyled d-flex flex-column gap-2">
+          <li><a href="reservation.html" class="text-white-50 text-decoration-none">Bus interurbains</a></li>
+          <li><a href="#" class="text-white-50 text-decoration-none">Location de véhicules</a></li>
+          <li><a href="#" class="text-white-50 text-decoration-none">Expédition de colis</a></li>
+        </ul>
+      </nav>
+
+      <!-- Contact -->
+      <div class="col-lg-4 col-md-4">
+        <h6 class="text-uppercase mb-3">Contact — Agence Douala</h6>
+        <address class="list-unstyled d-flex flex-column gap-2 text-white-50 small">
+          <div class="d-flex"><i class="bi bi-geo-alt me-2"></i><span>Akwa, Boulevard de la Liberté, Douala</span></div>
+          <div class="d-flex"><i class="bi bi-telephone me-2"></i><a href="tel:+237699000000" class="text-white-50 text-decoration-none">+237 6 99 00 00 00</a></div>
+          <div class="d-flex"><i class="bi bi-envelope me-2"></i><a href="mailto:contact@vexvoyage.cm" class="text-white-50 text-decoration-none">contact@vexvoyage.cm</a></div>
+        </address>
+      </div>
+    </div>
+
+    <hr class="border-secondary my-4">
+
+    <!-- Bottom Bar -->
+    <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-center gap-2 text-center text-white-50 small">
+      <p class="mb-0">&copy; 2026 Vex Voyage. Tous droits réservés.</p>
+      <div class="d-flex gap-3">
+        <a href="#" class="text-white-50 text-decoration-none">Conditions générales</a>
+        <a href="#" class="text-white-50 text-decoration-none">Politique de confidentialité</a>
+      </div>
+    </div>
+  </div>
+
+  </footer>
+    <link rel="stylesheet" href="/node_modules/bootstrap/dist/js/bootstrap.min.js">
+</body>
+
+</html>

@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vex Voyage — Voyagez sereinement à travers le Cameroun</title>
+  <meta name="description" content="Vex Voyage, agence de voyage terrestre basée à Douala : réservation de bus, location de véhicules et expédition de colis dans tout le Cameroun.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <!-- CSS personnalisé Vex Voyage -->
+  <link rel="stylesheet" href="/node_modules/bootstrap/dist/css/bootstrap.min.css">
+</head>
+<body>
+
+  <header>
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top py-3">
+    <div class="container">
+      <!-- Logo -->
+      <a class="navbar-brand d-flex align-items-center fw-bold" href="index.html">
+        <span class="brand-icon text-primary me-2"><i class="bi bi-signpost-split-fill"></i></span>
+        Vex<span class="text-primary">Voyage</span>
+      </a>
+
+      <!-- Hamburger Menu -->
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Basculer la navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Navigation Links -->
+      <div class="collapse navbar-collapse" id="mainNavbar">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link px-lg-3" href="index.html">Accueil</a></li>
+          <li class="nav-item"><a class="nav-link px-lg-3 active fw-semibold" href="a-propos.html">À propos</a></li>
+          <li class="nav-item"><a class="nav-link px-lg-3" href="reservation.html">Réservation</a></li>
+          <li class="nav-item"><a class="nav-link px-lg-3" href="expedition.html">Expédition</a></li>
+        </ul>
+
+        <!-- Auth Buttons -->
+        <div class="d-flex gap-2 mt-3 mt-lg-0">
+          <a href="inscription.html" class="btn btn-outline-primary rounded-pill px-4">Inscription</a>
+          <a href="connexion.html" class="btn btn-primary rounded-pill px-4">Connexion</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+</header>
+
+  
+  <section class="hero-vex position-relative d-flex align-items-center" style="min-height: 85vh; background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('/image/agence\ de\ voyage.png') no-repeat center center/cover;">
+
+  <div class="container py-5">
+    <div class="row align-items-center g-5">
+      
+      <div class="col-lg-5 text-white">
+        <div class="d-inline-flex align-items-center gap-2 bg-white bg-opacity-10 px-3 py-1 rounded-pill mb-4 border border-white border-opacity-25">
+          <span class="bi bi-geo-alt-fill text-primary"></span>
+          <span class="small text-uppercase tracking-widest">Douala · Cameroun</span>
+        </div>
+        <h1 class="display-2 fw-bolder mb-4 leading-tight">Voyagez en toute <span class="text-primary">sérénité</span></h1>
+        <p class="lead opacity-90 mb-5">
+          Connectez-vous au Cameroun avec Vex Voyage. Réservez, louez, expédiez en un seul endroit.
+        </p>
+        
+        <div class="d-flex gap-5">
+          <div><h3 class="fw-bold mb-0">120+</h3><small class="opacity-75">Trajets jour</small></div>
+          <div><h3 class="fw-bold mb-0">18</h3><small class="opacity-75">Villes</small></div>
+          <div><h3 class="fw-bold mb-0">98%</h3><small class="opacity-75">Satisfaction</small></div>
+        </div>
+      </div>
+
+      <div class="col-lg-7">
+        <div class="card border-0 rounded-4 shadow-xl p-4 p-md-5 bg-white bg-opacity-95 backdrop-blur">
+          
+          <ul class="nav nav-pills nav-justified mb-4 p-1 bg-light rounded-pill" role="tablist">
+            <li class="nav-item"><button class="nav-link active rounded-pill fw-bold" data-bs-toggle="pill">Voyage</button></li>
+            <li class="nav-item"><button class="nav-link rounded-pill fw-bold" data-bs-toggle="pill">Location</button></li>
+            <li class="nav-item"><button class="nav-link rounded-pill fw-bold" data-bs-toggle="pill">Colis</button></li>
+          </ul>
+
+          <form action="reservation.html" method="get">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label class="small text-muted fw-bold mb-1">DÉPART</label>
+                <select class="form-select form-select-lg bg-light border-0"><option>Douala</option></select>
+              </div>
+              <div class="col-md-6">
+                <label class="small text-muted fw-bold mb-1">ARRIVÉE</label>
+                <select class="form-select form-select-lg bg-light border-0"><option>Yaoundé</option></select>
+              </div>
+              <div class="col-md-6">
+                <label class="small text-muted fw-bold mb-1">DATE</label>
+                <input type="date" class="form-control form-control-lg bg-light border-0">
+              </div>
+              <div class="col-md-6">
+                <label class="small text-muted fw-bold mb-1">PASSAGERS</label>
+                <input type="number" class="form-control form-control-lg bg-light border-0" value="1">
+              </div>
+              <div class="col-12 mt-4">
+                <button type="submit" class="btn btn-primary btn-lg w-100 rounded-pill shadow-sm fw-bold">Rechercher mon trajet</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+  <!-- ============================== NOS DESTINATIONS ============================== -->
+<section class="py-5 bg-light">
+  <div class="container">
+    <div class="d-flex justify-content-between align-items-end mb-5">
+      <div>
+        <h2 class="display-6 fw-bold mb-1">Nos destinations populaires</h2>
+        <p class="text-muted mb-0">Partez en toute confiance avec Vex Voyage.</p>
+      </div>
+      <a href="#" class="btn btn-outline-primary rounded-pill px-4">Voir tout</a>
+    </div>
+
+    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
+      
+      
+
+      <div class="col">
+        <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden hover-lift">
+          <div class="position-relative">
+            <img src="/image/bus vip.png" class="card-img-top" style="height: 180px; object-fit: cover;" alt="Bafoussam">
+            <span class="position-absolute top-0 start-0 bg-primary text-white m-3 px-2 py-1 rounded small">Standard</span>
+          </div>
+          <div class="card-body p-4">
+            <h5 class="card-title fw-bold mb-1">Douala → bamenda</h5>
+            <p class="text-muted small mb-3"><i class="bi bi-geo-alt-fill me-1"></i>Akwa ↔ Gare centrale</p>
+            <div class="d-flex justify-content-between align-items-center mt-3">
+              <span class="fs-5 fw-bold text-primary">6 500 <small class="fs-6">FCFA</small></span>
+              <a href="reservation.html" class="btn btn-primary rounded-pill px-3 py-2 btn-sm">Réserver</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden hover-lift">
+          <div class="position-relative">
+            <img src="/image/bus vip.png" class="card-img-top" style="height: 180px; object-fit: cover;" alt="Bafoussam">
+            <span class="position-absolute top-0 start-0 bg-primary text-white m-3 px-2 py-1 rounded small">Standard</span>
+          </div>
+          <div class="card-body p-4">
+            <h5 class="card-title fw-bold mb-1">Douala → yaounde</h5>
+            <p class="text-muted small mb-3"><i class="bi bi-geo-alt-fill me-1"></i>Akwa ↔ Gare centrale</p>
+            <div class="d-flex justify-content-between align-items-center mt-3">
+              <span class="fs-5 fw-bold text-primary">6 500 <small class="fs-6">FCFA</small></span>
+              <a href="reservation.html" class="btn btn-primary rounded-pill px-3 py-2 btn-sm">Réserver</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden hover-lift">
+          <div class="position-relative">
+            <img src="/image/bus vip.png" class="card-img-top" style="height: 180px; object-fit: cover;" alt="Bafoussam">
+            <span class="position-absolute top-0 start-0 bg-primary text-white m-3 px-2 py-1 rounded small">Standard</span>
+          </div>
+          <div class="card-body p-4">
+            <h5 class="card-title fw-bold mb-1">Douala → cribi</h5>
+            <p class="text-muted small mb-3"><i class="bi bi-geo-alt-fill me-1"></i>Akwa ↔ Gare centrale</p>
+            <div class="d-flex justify-content-between align-items-center mt-3">
+              <span class="fs-5 fw-bold text-primary">6 500 <small class="fs-6">FCFA</small></span>
+              <a href="reservation.html" class="btn btn-primary rounded-pill px-3 py-2 btn-sm">Réserver</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden hover-lift">
+          <div class="position-relative">
+            <img src="/image/bus vip.png" style="height: 180px; object-fit: cover;" alt="Bafoussam">
+            <span class="position-absolute top-0 start-0 bg-primary text-white m-3 px-2 py-1 rounded small">Standard</span>
+          </div>
+          <div class="card-body p-4">
+            <h5 class="card-title fw-bold mb-1">Douala → Bafoussam</h5>
+            <p class="text-muted small mb-3"><i class="bi bi-geo-alt-fill me-1"></i>Akwa ↔ Gare centrale</p>
+            <div class="d-flex justify-content-between align-items-center mt-3">
+              <span class="fs-5 fw-bold text-primary">6 500 <small class="fs-6">FCFA</small></span>
+              <a href="reservation.html" class="btn btn-primary rounded-pill px-3 py-2 btn-sm">Réserver</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      </div>
+  </div>
+</section>
+<section class="container-fluid py-5">
+  <div class="container">
+    <div id="vexCarousel" class="carousel slide carousel-fade shadow-lg rounded-4 overflow-hidden" data-bs-ride="carousel">
+      
+      <!-- Indicateurs -->
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#vexCarousel" data-bs-slide-to="0" class="active"></button>
+        <button type="button" data-bs-target="#vexCarousel" data-bs-slide-to="1"></button>
+        <button type="button" data-bs-target="#vexCarousel" data-bs-slide-to="2"></button>
+      </div>
+
+      <!-- Slides -->
+      <div class="carousel-inner">
+        <!-- Slide 1 -->
+        <div class="carousel-item active" style="height: 500px;">
+          <img src="/image/colection.png" class="d-block w-100 h-100 object-fit-cover" alt="Bus voyage">
+          <div class="carousel-caption d-none d-md-block h-100 d-flex flex-column justify-content-center align-items-center">
+            <h1 class="display-3 fw-bold">Vex Voyage</h1>
+            <p class="lead">Voyagez partout au Cameroun avec confort et sécurité.</p>
+            <a href="/reservation.html" class="btn btn-primary btn-lg rounded-pill px-4">Réserver mon billet</a>
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="carousel-item" style="height: 500px;">
+          <img src="/image/interieure du bus.png" class="d-block w-100 h-100 object-fit-cover" alt="Douala">
+          <div class="carousel-caption d-none d-md-block h-100 d-flex flex-column justify-content-center align-items-center">
+            <h1 class="display-3 fw-bold">Destinations Premium</h1>
+            <p class="lead">De Douala à Yaoundé, profitez de nos bus VIP.</p>
+              <a href="/reservation.html" class="btn btn-primary btn-lg rounded-pill px-4">Réserver mon billet</a>
+          </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="carousel-item" style="height: 500px;">
+          <img src="/image/bus vip.png" class="d-block w-100 h-100 object-fit-cover" alt="Paysage">
+          <div class="carousel-caption d-none d-md-block h-100 d-flex flex-column justify-content-center align-items-center">
+            <h1 class="display-3 fw-bold">Expédition express</h1>
+            <p class="lead">Confiez-nous vos colis en toute sérénité.</p>
+            <a href="/reservation.html" class="btn btn-primary btn-lg rounded-pill px-4">Réserver mon billet</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contrôles -->
+      <button class="carousel-control-prev" type="button" data-bs-target="#vexCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#vexCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+        <a href="/reservation.html" class="btn btn-primary btn-lg rounded-pill px-4">Réserver mon billet</a>
+      </button>
+    </div>
+  </div>
+  
+</section>
+<section class="faq-section py-5">
+  <div class="container-fluid py-5">
+    <div class="row justify-content-center">
+      <div class="col-lg-7 text-center mb-5">
+        <span class="badge bg-primary bg-opacity-10 text-primary mb-3 px-3 py-2 rounded-pill">Besoin d'aide ?</span>
+        <h2 class="fw-bold display-5">Questions fréquentes</h2>
+        <p class="text-muted">Trouvez rapidement les réponses à vos interrogations sur nos services.</p>
+        <a href="/reservation.html" class="btn btn-primary btn-lg rounded-pill px-4">Réserver mon billet</a>
+      </div>
+    </div>
+
+    <div class="row justify-content-center">
+      <div class="col-lg-8">
+        <div class="accordion accordion-flush" id="vexFaq">
+          
+          <div class="accordion-item mb-3 rounded-4 shadow-sm border-0">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed rounded-4 py-4" type="button" data-bs-toggle="collapse" data-bs-target="#q1">
+                <i class="bi bi-question-circle me-3 text-primary"></i> Comment réserver mon billet ?
+              </button>
+            </h2>
+            <div id="q1" class="accordion-collapse collapse" data-bs-parent="#vexFaq">
+              <div class="accordion-body px-4 pb-4">
+                Sélectionnez votre trajet, choisissez vos places et validez via Mobile Money. C'est instantané et sécurisé.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item mb-3 rounded-4 shadow-sm border-0">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed rounded-4 py-4" type="button" data-bs-toggle="collapse" data-bs-target="#q1">
+                <i class="bi bi-question-circle me-3 text-primary"></i> Comment réserver mon billet ?
+              </button>
+            </h2>
+            <div id="q1" class="accordion-collapse collapse" data-bs-parent="#vexFaq">
+              <div class="accordion-body px-4 pb-4">
+                Sélectionnez votre trajet, choisissez vos places et validez via Mobile Money. C'est instantané et sécurisé.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item mb-3 rounded-4 shadow-sm border-0">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed rounded-4 py-4" type="button" data-bs-toggle="collapse" data-bs-target="#q2">
+                <i class="bi bi-shield-check me-3 text-primary"></i> Mes paiements sont-ils sécurisés ?
+              </button>
+            </h2>
+            <div id="q2" class="accordion-collapse collapse" data-bs-parent="#vexFaq">
+              <div class="accordion-body px-4 pb-4">
+                Absolument. Vex Voyage utilise des protocoles de chiffrement conformes aux standards de sécurité bancaire pour vos transactions.
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+ 
+<!-- ============================== FOOTER ============================== -->
+  <footer class="footer-vex py-5 bg-dark text-white">
+  <div class="container">
+    <div class="row g-4">
+      
+      <!-- Brand & Description -->
+      <div class="col-lg-4">
+        <a class="navbar-brand-vex text-white d-inline-flex mb-3" href="index.html">
+          <span class="brand-icon me-2"><i class="bi bi-signpost-split-fill"></i></span>
+          Vex<span class="brand-accent">Voyage</span>
+        </a>
+        <p class="text-white-50 small">Agence de voyage terrestre basée à Douala, Cameroun. Réservation de bus, location de véhicules et expédition de colis partout au pays.</p>
+        <div class="d-flex gap-3 mt-3">
+          <a href="#" class="social-icon-circle" aria-label="Suivez-nous sur Facebook"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="social-icon-circle" aria-label="Découvrez nos photos sur Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="social-icon-circle" aria-label="Contactez-nous sur WhatsApp"><i class="bi bi-whatsapp"></i></a>
+        </div>
+      </div>
+
+      <!-- Navigation -->
+      <nav class="col-lg-2 col-md-4" aria-label="Navigation principale">
+        <h6 class="text-uppercase mb-3">Navigation</h6>
+        <ul class="list-unstyled d-flex flex-column gap-2">
+          <li><a href="index.html" class="text-white-50 text-decoration-none">Accueil</a></li>
+          <li><a href="a-propos.html" class="text-white-50 text-decoration-none">À propos</a></li>
+          <li><a href="reservation.html" class="text-white-50 text-decoration-none">Réservation</a></li>
+          <li><a href="#" class="text-white-50 text-decoration-none">Location</a></li>
+        </ul>
+      </nav>
+
+      <!-- Services -->
+      <nav class="col-lg-2 col-md-4" aria-label="Navigation des services">
+        <h6 class="text-uppercase mb-3">Services</h6>
+        <ul class="list-unstyled d-flex flex-column gap-2">
+          <li><a href="reservation.html" class="text-white-50 text-decoration-none">Bus interurbains</a></li>
+          <li><a href="#" class="text-white-50 text-decoration-none">Location de véhicules</a></li>
+          <li><a href="#" class="text-white-50 text-decoration-none">Expédition de colis</a></li>
+        </ul>
+      </nav>
+
+      <!-- Contact -->
+      <div class="col-lg-4 col-md-4">
+        <h6 class="text-uppercase mb-3">Contact — Agence Douala</h6>
+        <address class="list-unstyled d-flex flex-column gap-2 text-white-50 small">
+          <div class="d-flex"><i class="bi bi-geo-alt me-2"></i><span>Akwa, Boulevard de la Liberté, Douala</span></div>
+          <div class="d-flex"><i class="bi bi-telephone me-2"></i><a href="tel:+237699000000" class="text-white-50 text-decoration-none">+237 6 99 00 00 00</a></div>
+          <div class="d-flex"><i class="bi bi-envelope me-2"></i><a href="mailto:contact@vexvoyage.cm" class="text-white-50 text-decoration-none">contact@vexvoyage.cm</a></div>
+        </address>
+      </div>
+    </div>
+
+    <hr class="border-secondary my-4">
+
+    <!-- Bottom Bar -->
+    <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-center gap-2 text-center text-white-50 small">
+      <p class="mb-0">&copy; 2026 Vex Voyage. Tous droits réservés.</p>
+      <div class="d-flex gap-3">
+        <a href="#" class="text-white-50 text-decoration-none">Conditions générales</a>
+        <a href="#" class="text-white-50 text-decoration-none">Politique de confidentialité</a>
+      </div>
+    </div>
+  </div>
+
+  </footer>
+
+  <!-- Bootstrap 5.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
